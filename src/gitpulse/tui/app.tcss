@@ -1,0 +1,59 @@
+Screen {
+    layout: horizontal;
+}
+
+#repo-list {
+    width: 28;
+    min-width: 20;
+    border: solid $primary;
+    padding: 0 1;
+}
+
+#right-panel {
+    width: 1fr;
+    layout: vertical;
+}
+
+#heatmap-widget {
+    height: 11;
+    border: solid $accent;
+    padding: 0 1;
+}
+
+#h-row {
+    height: 14;
+    layout: horizontal;
+}
+
+#lang-widget {
+    width: 1fr;
+    border: solid $accent;
+    padding: 0 1;
+}
+
+#contrib-widget {
+    width: 1fr;
+    border: solid $accent;
+    padding: 0 1;
+}
+
+#commit-widget {
+    height: 1fr;
+    border: solid $accent;
+    padding: 0 1;
+}
+
+#footer-bar {
+    height: 1;
+    background: $primary;
+    color: $text;
+    padding: 0 1;
+}
+
+ListView > ListItem {
+    padding: 0 1;
+}
+
+ListView > ListItem.--highlight {
+    background: $accent;
+}
